@@ -1,0 +1,64 @@
+{
+  "clientList": {
+    "title": "Client Listesi",
+    "refresh": "Yenile",
+    "error": "Hata!",
+    "tryAgain": "Tekrar Dene",
+    "loadingError": "Client verileri yüklenirken hata oluştu:",
+    "emptyText": "📋 Henüz client kaydı bulunmuyor",
+    "totalText": "client",
+    "columns": {
+      "name": "Ad Soyad",
+      "gender": "Cinsiyet",
+      "birthDate": "Doğum Tarihi",
+      "age": "Yaş",
+      "caregiver": "Vasi/Ebeveyn"
+    },
+    "genders": {
+      "male": "Erkek",
+      "female": "Kadın"
+    }
+  },
+    "selfCaregiver": "Kendisi",
+  "navigation": {
+    "home": "Ana Sayfa",
+    "clientManagement": "Client Yönetimi",
+    "dashboard": "Dashboard",
+    "settings": "Ayarlar"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "export": "Dışa Aktar",
+    "import": "İçe Aktar"
+  },
+  "language": {
+    "turkish": "Türkçe",
+    "english": "English"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "📊 Dashboard",
+      "description": "İstatistikler ve raporlar",
+      "comingSoon": "Dashboard sayfası yakında gelecek..."
+    },
+    "settings": {
+      "title": "⚙️ Ayarlar",
+      "description": "Sistem konfigürasyonu",
+      "comingSoon": "Ayarlar sayfası yakında gelecek..."
+    },
+    "home": {
+      "title": "🏥 TheraPakt - Hastane Yönetim Sistemi",
+      "subtitle": "Modern ve profesyonel hastane yönetim sistemi",
+      "clientManagementTitle": "👥 Client Yönetimi",
+      "clientManagementDesc": "Hasta kayıtlarını görüntüle ve yönet",
+      "clientListButton": "Client Listesi →"
+    }
+  }
+}

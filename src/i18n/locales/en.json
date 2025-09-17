@@ -1,0 +1,64 @@
+{
+  "clientList": {
+    "title": "Client List",
+    "refresh": "Refresh",
+    "error": "Error!",
+    "tryAgain": "Try Again",
+    "loadingError": "Error occurred while loading client data:",
+    "emptyText": "📋 No client records found yet",
+    "totalText": "clients",
+    "columns": {
+      "name": "Full Name",
+      "gender": "Gender",
+      "birthDate": "Birth Date",
+      "age": "Age",
+      "caregiver": "Caregiver"
+    },
+    "genders": {
+      "male": "Male",
+      "female": "Female"
+    }
+  },
+    "selfCaregiver": "Self",
+  "navigation": {
+    "home": "Home",
+    "clientManagement": "Client Management",
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import"
+  },
+  "language": {
+    "turkish": "Türkçe",
+    "english": "English"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "📊 Dashboard",
+      "description": "Statistics and reports",
+      "comingSoon": "Dashboard page coming soon..."
+    },
+    "settings": {
+      "title": "⚙️ Settings",
+      "description": "System configuration",
+      "comingSoon": "Settings page coming soon..."
+    },
+    "home": {
+      "title": "🏥 TheraPakt - Hospital Management System",
+      "subtitle": "Modern and professional hospital management system",
+      "clientManagementTitle": "👥 Client Management",
+      "clientManagementDesc": "View and manage patient records",
+      "clientListButton": "Client List →"
+    }
+  }
+}
